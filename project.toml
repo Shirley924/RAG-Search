@@ -1,0 +1,16 @@
+[project]
+name = "aorus-spec-rag"
+version = "0.1.0"
+description = "基於 Gemma-2-2B 的 AORUS 筆電規格 RAG 系統"
+dependencies = [
+    "llama-cpp-python",
+    "sentence-transformers",
+    "beautifulsoup4",
+    "numpy",
+    "scikit-learn",
+    "requests",
+    "curl_cffi",
+]
+
+[tool.uv]
+managed = true
